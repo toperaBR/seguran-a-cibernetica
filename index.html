@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital - Senha Segura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>🔐 Gerador de Senhas Seguras</h1>
+
+        <p>
+            Crie uma senha e veja uma estimativa da quantidade de combinações
+            possíveis.
+        </p>
+
+        <label for="senha">Digite uma senha:</label>
+
+        <div class="campo-senha">
+            <input
+                type="password"
+                id="senha"
+                placeholder="Digite sua senha"
+            >
+            <button id="mostrarSenha">Mostrar</button>
+        </div>
+
+        <div class="resultado">
+            <p>Força da senha:</p>
+            <div class="barra">
+                <div id="barraForca"></div>
+            </div>
+
+            <p id="mensagem">Digite uma senha para começar.</p>
+            <p id="combinacoes"></p>
+            <p id="tempo"></p>
+        </div>
+
+        <button id="gerarSenha" class="gerar">
+            Gerar senha segura
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
